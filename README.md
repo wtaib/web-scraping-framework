@@ -16,6 +16,7 @@ The repository is organized as follows:
 
 **Backend/**: Holds the backend code responsible for server-side logic and data interactions.
 * **server.py**: The main entry point for the backend server.
+* **requirements.txt**:file lists the project's backend dependencies.
 * **`components/`**: This directory contains the main functionality of the backend
     * **`clean.py`**: A script for data cleaning and preprocessing.
     * **`visualize.py`**: A script for data visualization.
