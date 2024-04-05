@@ -5,7 +5,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
 ## Project Structure
 
 The repository is organized as follows:
-
+**`documenation.pdf`** the file contains the documenation framework
 **`frontend/`**: Contains all frontend code for the user interface.
 
 * **`components/`**: Holds your source code for the frontend application.
