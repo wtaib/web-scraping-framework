@@ -52,7 +52,7 @@ Before you begin, ensure you have the following tools installed on your developm
 
 4. **Set up backend environment:**
 
-   Go to the `Backend` directory and run the appropriate command `pip install requirements.txt` to install the necessary frontend libraries.
+   Go to the `Backend` directory and run the appropriate command `pip install requirements.txt` to install the necessary backend libraries.
 
 ## Running the Application
 
