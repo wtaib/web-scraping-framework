@@ -32,7 +32,7 @@ Before you begin, ensure you have the following tools installed on your developm
 
 - A code editor or IDE of your choice (e.g., Visual Studio Code, Sublime Text)
 - Node.js and npm (or yarn) for frontend development (https://nodejs.org/en)
-- A backend development environment suitable for your chosen framework or language
+- Python 3 for backend development with Flask (https://www.python.org/downloads/)
 - Git for version control (https://git-scm.com/downloads)
 
 ### Development Setup
