@@ -8,11 +8,10 @@ The repository is organized as follows:
 
 **`frontend/`**: Contains all frontend code for the user interface.
 
-* **src/**: Holds your source code for the frontend application.
-    * **App.js**: The main entry point for your frontend application.
-    * **components/**: Contains reusable UI components for your application.
-        * **Main.js**: An example component file
-- `backend/`: Holds the backend code responsible for server-side logic and data interactions.
+* **`src/`**: Holds your source code for the frontend application.
+    * **`App.js`**: The main entry point for your frontend application.
+    * **`components/`**: Contains reusable UI components for your application.
+        * **`Main.js`**: An example component file
 
 ## Getting Started
 
