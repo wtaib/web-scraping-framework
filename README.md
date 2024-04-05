@@ -15,16 +15,17 @@ The repository is organized as follows:
 
 
 **Backend/**: Holds the backend code responsible for server-side logic and data interactions.
+* **server.py**: The main entry point for the backend server. This script likely handles tasks such as:
+    * Data cleaning and preprocessing
+    * Data handling and manipulation
+    * API endpoints (if applicable)
+    * Server logic and routing
+* **`components/`**: This directory contains the main functionality of the backend
+    * **`clean.py`**: A script for data cleaning and preprocessing.
+    * **`visualize.py`**: A script for data visualization.
+* **`router/`**: Contains all scripts for scraping data from external sources.
+    * **`scraper_1.py`**: script for scraping data from external source
 
-**Note:** The comments for this section seem to be mistaken. The `Backend` folder should not contain frontend code. Here's a possible correction:
-
-* **clean.py**: A script (likely in Python) for backend functionality (e.g., data cleaning).
-* **components/`**: (**Incorrect** - This directory should likely be in the `frontend` folder) 
-    * **clean.py**: (**Incorrect** - This file should likely be in the `frontend` folder) 
-    * **visualize.py**: (**Incorrect** - This file should likely be in the `frontend` folder) 
-* **scrappers/`**: Contains scripts for scraping data from external sources (likely in Python).
-
-**Note:** This is just an example structure. You can customize it based on your specific project needs.
 
 
 ## Getting Started
