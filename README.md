@@ -1,5 +1,3 @@
-Absolutely! Here's the revised README.md with instructions formatted for a more general audience, avoiding specific commands:
-
 **# [Project Name]**
 
 This repository houses the codebase for [Project Name], a project with both frontend and backend components.
