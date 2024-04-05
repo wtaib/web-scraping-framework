@@ -13,13 +13,19 @@ The repository is organized as follows:
     * **`components/`**: Contains reusable UI components for your application.
         * **`Main.js`**: An example component file
 
-**`Backend/`**: Contains all frontend code for the user interface.
-* **`clean.py`**: The main entry point for your frontend application.
 
-* **`Component/`**: Holds your source code for the frontend application.
-    * **`clean.py`**: The main entry point for your frontend application.
-    * **`visualize.py`**: The main entry point for your frontend application.
-* **`scrappers/`**: Contains reusable UI components for your application.
+**Backend/**: Holds the backend code responsible for server-side logic and data interactions.
+
+**Note:** The comments for this section seem to be mistaken. The `Backend` folder should not contain frontend code. Here's a possible correction:
+
+* **clean.py**: A script (likely in Python) for backend functionality (e.g., data cleaning).
+* **components/`**: (**Incorrect** - This directory should likely be in the `frontend` folder) 
+    * **clean.py**: (**Incorrect** - This file should likely be in the `frontend` folder) 
+    * **visualize.py**: (**Incorrect** - This file should likely be in the `frontend` folder) 
+* **scrappers/`**: Contains scripts for scraping data from external sources (likely in Python).
+
+**Note:** This is just an example structure. You can customize it based on your specific project needs.
+
 
 ## Getting Started
 
