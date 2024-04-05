@@ -14,7 +14,7 @@ The repository is organized as follows:
         * **`Main.js`**: An example component file
 
 **`Backend/`**: Contains all frontend code for the user interface.
-    * **`clean.py`**: The main entry point for your frontend application.
+* **`clean.py`**: The main entry point for your frontend application.
 
 * **`Component/`**: Holds your source code for the frontend application.
     * **`clean.py`**: The main entry point for your frontend application.
