@@ -1,12 +1,13 @@
-# [Project Name]
+# Automatic Web scraping framework
 
-This repository houses the codebase for [Project Name], a project with both frontend and backend components.
+This repository houses the codebase for Automatic web scraping to scrape news related to healthcare from online sources.
 
 ## Project Structure
 
 The repository is organized as follows:
 
 - `frontend/`: Contains all frontend code for the user interface.
+      - `src/`
 - `backend/`: Holds the backend code responsible for server-side logic and data interactions.
 
 ## Getting Started
