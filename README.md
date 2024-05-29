@@ -14,7 +14,10 @@
 </p>
 <h3>What is HeReFaNMi</h3>
 
-HeReFaNMi is one of ten <a href="https://www.zdnet.fr/blogs/l-esprit-libre/ngi-search-la-commission-europeenne-finance-dix-logiciels-open-source-de-recherche-39960000.htm"> NGI search</a> project stands for Health-Related Fake News Mitigation NGI-Search. It's an AI-beased system designed to detect and identify fake news related healthcare.
+HeReFaNMi  is one of ten <a href="https://www.zdnet.fr/blogs/l-esprit-libre/ngi-search-la-commission-europeenne-finance-dix-logiciels-open-source-de-recherche-39960000.htm"> NGI search</a> project stands for Health-Related Fake News Mitigation NGI-Search. It's an AI-beased system designed to detect and identify fake news related healthcare.
+The proposed system will use continuous learning to distinguish between fake news and real news. Current NLP techniques for detecting fake news have limitations, as most rely on supervised learning. The proposed system aims to overcome these limitations by continuously updating the knowledge base with emerging events.
+
+Translated with DeepL.com (free version)
 <h3>Automatic web scraping framework </h3>
 <p>Automatic web scraping framework is a platform to scrape RAW dataset (news and articles related to healthcare) from diverse online sources that can be useed to train large language models. These models are meant to detect fake news specifically in the healthcare domain
 </p>
