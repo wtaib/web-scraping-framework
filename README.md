@@ -27,7 +27,7 @@ health-related topics.
 <li><a href="https://www.nhs.uk/">NHS (National Health Service) </a>: The NHS is a <B> government-funded healthcare platform in the United Kingdom </B>. Established in 1948, it provides comprehensive medical services to residents, primarily financed through taxation and It operates under the oversight of government health departments in England, Scotland, Wales, and Northern Ireland, offering healthcare that is largely free at the point of use.</li>
 
   <li>
-   <a href="https://medlineplus.gov/"></a> MedlinePlus is a government-operated online health information platform provided by the National Library of Medicine, a division of the National Institutes of Health (NIH) in the United States. It offers a vast array of reliable and up-to-date health information to empower individuals in making informed decisions about their well-being.
+   <a href="https://medlineplus.gov/"> MedlinePlus </a>: It is a government-operated online health information platform provided by the National Library of Medicine, a division of the National Institutes of Health (NIH) in the United States. It offers a vast array of reliable and up-to-date health information to empower individuals in making informed decisions about their well-being.
   </li>
 </p>
 
