@@ -33,6 +33,8 @@ health-related topics.
   <li><a href="https://www.statnews.com/ ">STAT News</a>: It is a credible source of health and medical news due to its commitment to accuracy, thorough reporting, and transparency. With seasoned professionals in health journalism, the company ensures expertise in covering complex topics. Rigorous fact-checking and in-depth analysis further enhance credibility, while transparent sourcing allows readers to verify information. Recognition and awards within the healthcare industry also validate STAT News' reputation for quality journalism.</li>
 
   <li><a href="https://www.medpagetoday.com/">MedPage Today </a>: It is a reputable online news source dedicated to providing healthcare professionals with up-to-date medical news and information. It covers a wide range of topics, including clinical research, medical guidelines, healthcare policy, and professional development. MedPage Today is known for its rigorous reporting, evidence-based content, and contributions from experts in the field. It is considered credible due to its commitment to accuracy, transparency, and adherence to journalistic standards.</li>
+
+  <li><a href="https://www.webmd.com/">WebMD </a>: It is leading source for trustworthy and timely health and medical news and information providing credible health information. The Medical Team collaborates with over 100 doctors and health experts nationwide, ensuring that its content is accurate, up-to-date, and promotes healthier living.</li>
 </p>
 
 This repository houses the codebase for Automatic web scraping to scrape news related to healthcare from online sources.
