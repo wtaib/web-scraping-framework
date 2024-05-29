@@ -3,6 +3,19 @@
   <img src="https://github.com/Walid-Taib/web-scraping-framework/blob/main/NGISearch_Sticler.png" widh="200" height="200" />
 </p>
 <h3 align="center">HeReFaNMi NGI Search project</h3>
+<p align="center">
+    An awesome README template to jumpstart your projects!
+    <br />
+    <a href="https://github.com/othneildrew/Best-README-Template"><strong>Explore the docs »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
+    ·
+    <a href="https://github.com/othneildrew/Best-README-Template/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
+    ·
+    <a href="https://github.com/othneildrew/Best-README-Template/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
+ 
+</p>
 
 
 The project is known as HeReFaNMi stands for Health-Related Fake News Mitigation funded by NGI-Search. It's an AI-powered system designed to detect and identify fake news articles related healthcare.
