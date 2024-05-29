@@ -58,25 +58,18 @@ This repository houses the codebase for Automatic web scraping to scrape news re
 ```
 
 
-The repository is organized as follows:
-**`documenation.pdf`** the file contains the documenation framework
-**`frontend/`**: Contains all frontend code for the user interface.
+### Built With
 
-* **`components/`**: Holds your source code for the frontend application.
-    * **`App.js`**: The main entry point for your frontend application.
-    * **`components/`**: Contains reusable UI components for your application.
-        * **`Main.js`**: An example component file
+This section should list any major frameworks/libraries used to bootstrap your project. Leave any add-ons/plugins for the acknowledgements section. Here are a few examples.
 
-
-**Backend/**: Holds the backend code responsible for server-side logic and data interactions.
-* **server.py**: The main entry point for the backend server.
-* **requirements.txt**:file lists the project's backend dependencies.
-* **`components/`**: This directory contains the main functionality of the backend
-    * **`clean.py`**: A script for data cleaning and preprocessing.
-    * **`visualize.py`**: A script for data visualization.
-* **`router/`**: Contains all scripts for scraping data from external sources.
-    * **`scraper_1.py`**: script for scraping data from external source
-
+* [![Next][Next.js]][Next-url]
+* [![React][React.js]][React-url]
+* [![Vue][Vue.js]][Vue-url]
+* [![Angular][Angular.io]][Angular-url]
+* [![Svelte][Svelte.dev]][Svelte-url]
+* [![Laravel][Laravel.com]][Laravel-url]
+* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
+* [![JQuery][JQuery.com]][JQuery-url]
 
 
 ## Getting Started
