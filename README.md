@@ -2,7 +2,7 @@
 <p align="center">
   <img src="https://github.com/Walid-Taib/web-scraping-framework/blob/main/NGISearch_Sticler.png" widh="200" height="200" />
 </p>
-<h3 align="center">Best-README-Template</h3>
+<h3 align="center">HeReFaNMi NGI Search project</h3>
 
 
 The project is known as HeReFaNMi stands for Health-Related Fake News Mitigation funded by NGI-Search. It's an AI-powered system designed to detect and identify fake news articles related healthcare.
