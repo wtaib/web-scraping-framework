@@ -40,7 +40,26 @@ health-related topics.
 
 This repository houses the codebase for Automatic web scraping to scrape news related to healthcare from online sources.
 
-## Project Structure
+## Features:
+
+
+```
+Breadcrumbsweb-scraping-framework/
+ ├── RL/ --- Scripts for the RL module implementantaton.
+ |    ├── DQL.py  --- Contains the adapted DDQL implementation.
+ |    └── MLP.py --- The neural network structure used for the DDQL agent.
+ | 
+ ├── clientFL/ --- Defining the FL client class. 
+ ├── data_division/ --- Creating and storing different non-iid data divisions.
+ |    ├── MobiAct/MobiAct_divisions.py  --- Script for creating the MobiAct divisions.
+ ├── data_manipulation/ --- Enabling the creation of structured non-iid data divisions among the clients for CIFAR-10 and MNIST. 
+ ├── data_preprocessing/ --- Contains a script that pre-processes MobiAct data.
+ ├── models/ --- Contains the different neural networks used for each dataset.
+ └──serverFL/
+      ├── Server_FAVOR.py  --- Contains the FAVOR implementation.
+      ├── Server_FLASHRL.py  --- Contains the **FLASH-RL** implementation.
+      └── Server_FedProx.py --- Contains the FedProx and FedAVG implementation.
+```
 
 The repository is organized as follows:
 **`documenation.pdf`** the file contains the documenation framework
