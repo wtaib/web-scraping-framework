@@ -71,14 +71,9 @@ This section should list any major frameworks/libraries used to bootstrap your p
 
 ### Prerequisites
 
-Before you begin, ensure you have the following tools installed on your development machine:
 
-- A code editor or IDE of your choice (e.g., Visual Studio Code, Sublime Text)
-- Node.js and npm (or yarn) for frontend development (https://nodejs.org/en)
-- Python 3 for backend development with Flask (https://www.python.org/downloads/)
-- Git for version control (https://git-scm.com/downloads)
 
-### Development Setup
+## Development Setup
 
 1. **Clone the repository:**
 
