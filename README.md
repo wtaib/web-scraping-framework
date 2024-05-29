@@ -65,7 +65,7 @@ This section should list any major frameworks/libraries used to bootstrap your p
 * [![React][React.js]][React-url]
 * [![Flask][Flask]][Flask-url]
 * [![MongoDB][MongoDB]][MongoDB-url]
-
+* [![BeautifulSoup][BeautifulSoup]][BeautifulSoup-url]
 
 ## Getting Started
 
@@ -119,6 +119,8 @@ Before you begin, ensure you have the following tools installed on your developm
 [Flask]: https://img.shields.io/badge/flask-3.0.0%2B-blue?logo=flask
 [Flask-url]: https://vuejs.org](https://flask.palletsprojects.com/en/3.0.x/
 [MongoDB]: https://img.shields.io/badge/-MongoDB-4DB33D?style=flat&logo=mongodb&logoColor=FFFFFF
-[MongoDB-url]: https://www.mongodb.com/
+[BeautifulSoup-url]: https://shields.io/badge/BeautifulSoup-4-green
+[BeautifulSoup]: https://shields.io/badge/BeautifulSoup-4-green
+[BeautifulSoup-url]: https://shields.io/badge/BeautifulSoup-4-green
 
 
