@@ -1,4 +1,4 @@
-#  Automatic Web Scraping Framework 🚀:
+#  Automatic Web Scraping Framework 🚀
 <p align="center">
   <img src="https://github.com/Walid-Taib/Walid-Taib-HeReFaNMi-Web-scraping-Framework/blob/main/herefanmi.png" widh="200" height="200" />
 </p>
