@@ -114,7 +114,7 @@ Before you begin, ensure you have the following tools installed on your developm
 
 
 
-[React.js]: https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge
+[React.js]: https://shields.io/badge/react-black?logo=react&style=for-the-badge
 [React-url]: https://reactjs.org/](https://fr.legacy.reactjs.org/
 [Flask]: https://img.shields.io/badge/flask-3.0.0%2B-blue?logo=flask
 [Flask-url]: https://vuejs.org](https://flask.palletsprojects.com/en/3.0.x/
