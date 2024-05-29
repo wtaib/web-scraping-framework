@@ -120,11 +120,10 @@ Before you begin, ensure you have the following tools installed on your developm
 
 
 [React.js]: https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge
-[React-url]: https://reactjs.org/
-[Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
-[Vue-url]: https://vuejs.org/
-[Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
-[Angular-url]: https://angular.io/
-[Svelte.dev]: https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00
+[React-url]: https://reactjs.org/](https://fr.legacy.reactjs.org/
+[Flask]: https://img.shields.io/badge/flask-3.0.0%2B-blue?logo=flask
+[Flask-url]: https://vuejs.org](https://flask.palletsprojects.com/en/3.0.x/
+[MongoDB]: https://img.shields.io/badge/-MongoDB-4DB33D?style=flat&logo=mongodb&logoColor=FFFFFF
+[MongoDB-url]: https://www.mongodb.com/
 
 
