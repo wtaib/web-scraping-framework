@@ -19,9 +19,9 @@ The proposed system will use continuous learning to distinguish between fake new
 
 <h3>Automatic web scraping framework </h3>
 <p>As part of this project, we developed an automatic web scraping framework that will automatically scrape data from various online sources. Currently, we are utilizing 8 credible platforms:
-  <li><a href="https://www.cdc.gov/">  CDC (Centers for Disease Control and Prevention)</a>: The CDC is the national public
-health agency of the United States, operating under the Department of Health and Human
-Services. Headquartered in Atlanta, Georgia, it provides authoritative information on various
+  <li><a href="https://www.cdc.gov/">  CDC (Centers for Disease Control and Prevention)</a>:  The CDC is the national public
+health agency of the United States, operating under <B> the Department of Health and Human
+Services </B>. Headquartered in Atlanta, Georgia, it provides authoritative information on various
 health-related topics.
 </li>
 </p>
