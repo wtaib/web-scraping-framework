@@ -12,12 +12,12 @@
 
  
 </p>
-<h3>HeReFaNMi 🚀</h3>
+## HeReFaNMi 🚀
 
 HeReFaNMi  is one of ten <a href="https://www.zdnet.fr/blogs/l-esprit-libre/ngi-search-la-commission-europeenne-finance-dix-logiciels-open-source-de-recherche-39960000.htm"> NGI search</a> project stands for Health-Related Fake News Mitigation. It's an AI-beased system designed to detect and identify fake news related healthcare.
 The proposed system will use continuous learning to distinguish between fake news and real news. Current NLP techniques for detecting fake news have limitations, as most rely on supervised learning. The proposed system aims to overcome these limitations by continuously updating the knowledge base with emerging events.
 
-<h3>Automatic web scraping framework 🚀</h3>
+ ## Automatic web scraping framework 🚀
 <p>As part of this project, we developed an automatic web scraping framework that will automatically scrape data from various online sources. Currently, we are utilizing 8 credible platforms:
   <li><a href="https://www.cdc.gov/">  CDC (Centers for Disease Control and Prevention)</a>:  The CDC is the national public
 health agency of the United States, operating under <B> the Department of Health and Human
