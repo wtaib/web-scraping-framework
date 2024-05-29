@@ -1,10 +1,9 @@
-#  Automatic Web Scraping Framework 🚀
 <p align="center">
   <img src="https://github.com/Walid-Taib/web-scraping-framework/blob/main/NGISearch_Sticler.png" widh="200" height="200" />
 </p>
 <h3 align="center">HeReFaNMi NGI Search project</h3>
 <p align="center">
-    An awesome README template to jumpstart your projects!
+    Health-Related Fake News Mitigation
     <br />
     <a href="https://github.com/othneildrew/Best-README-Template"><strong>Explore the docs »</strong></a>
     <br />
