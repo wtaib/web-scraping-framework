@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/Walid-Taib/web-scraping-framework/blob/main/NGISearch_Sticler.png" widh="200" height="200" />
 </p>
-<h3 align="center">HeReFaNMi NGI Search project</h3>
+<h2 align="center">HeReFaNMi NGI Search project</h2>
 <p align="center">
     Health-Related Fake News Mitigation
     <br />
@@ -12,7 +12,7 @@
 
  
 </p>
-
+<h3>What is HeReFaNMi</h3>
 
 The project is one of ten <a href="https://www.zdnet.fr/blogs/l-esprit-libre/ngi-search-la-commission-europeenne-finance-dix-logiciels-open-source-de-recherche-39960000.htm"> NGI search</a> project stands for Health-Related Fake News Mitigation NGI-Search. It's an AI-powered system designed to detect and identify fake news articles related healthcare.
 <h3>Automatic web scraping framework </h3>
