@@ -8,7 +8,7 @@
     <a href="https://github.com/Walid-Taib/web-scraping-framework/blob/main/documentation.pdf"><strong>Explore the docs </strong></a>
     <br />
     <br />
-    <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
+    <a href="https://github.com/othneildrew/Best-README-Template](http://localhost:3000/">View Demo</a>
 
  
 </p>
