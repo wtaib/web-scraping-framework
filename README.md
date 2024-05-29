@@ -5,7 +5,7 @@
 <p align="center">
     Health-Related Fake News Mitigation
     <br />
-    <a href="[https://github.com/othneildrew/Best-README-Template](https://github.com/Walid-Taib/web-scraping-framework/blob/main/documentation.pdf)"><strong>Explore the docs »</stron</a>
+    <a href="https://github.com/Walid-Taib/web-scraping-framework/blob/main/documentation.pdf"><strong>Explore the docs »</stron</a>
     <br />
     <br />
     <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
