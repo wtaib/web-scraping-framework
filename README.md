@@ -47,6 +47,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
  web-scraping-framework/
  ├── Backend/ --- Holds the backend code responsible for server-side logic and data interactions.
  |    ├── server.py  --- handle request from the interface, manage the database and the dataset.
+ |    ├── visualize.py --- handle the visualization of the dataset
  |    └── router / --- Holds the scrappers.
  |         └─ scraper_1.py --- script for scraping data from external source.        
  ├── Frontend/ --- Holds the code for the user interface
