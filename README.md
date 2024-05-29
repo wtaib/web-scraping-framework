@@ -44,6 +44,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
 ## Code structure:
 
 
+
 ```
  web-scraping-framework/
  ├── Backend/ --- Holds the backend code responsible for server-side logic and data interactions.
@@ -58,7 +59,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
 ```
 
 
-### Built With
+## Built With
 
 This section should list any major frameworks/libraries used to bootstrap your project. Leave any add-ons/plugins for the acknowledgements section. Here are a few examples.
 
@@ -67,7 +68,6 @@ This section should list any major frameworks/libraries used to bootstrap your p
 * [![MongoDB][MongoDB]][MongoDB-url]
 * [![BeautifulSoup][BeautifulSoup]][BeautifulSoup-url]
 
-## Getting Started
 
 
 
