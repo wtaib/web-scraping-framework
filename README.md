@@ -45,7 +45,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
 
 ```
  web-scraping-framework/
- ├── RL/ --- Scripts for the RL module implementantaton.
+ ├── Backend/ --- Holds the backend code responsible for server-side logic and data interactions.
  |    ├── DQL.py  --- Contains the adapted DDQL implementation.
  |    └── MLP.py --- The neural network structure used for the DDQL agent.
  | 
