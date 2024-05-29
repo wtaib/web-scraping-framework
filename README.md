@@ -1,7 +1,8 @@
-# 🚀 Automatic Web Scraping Framework
+#  Automatic Web Scraping Framework 🚀:
 <p align="center">
   <img src="https://github.com/Walid-Taib/Walid-Taib-HeReFaNMi-Web-scraping-Framework/blob/main/herefanmi.png" widh="200" height="200" />
 </p>
+
 The project is known as HeReFaNMi stands for Health-Related Fake News Mitigation funded by NGI-Search. It's an AI-powered system designed to detect and identify fake news articles related healthcare.
 <h3>Automatic web scraping framework </h3>
 <p>Automatic web scraping framework is a platform to scrape RAW dataset (news and articles related to healthcare) from diverse online sources that can be useed to train large language models. These models are meant to detect fake news specifically in the healthcare domain
