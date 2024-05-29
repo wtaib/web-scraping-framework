@@ -24,7 +24,7 @@ health agency of the United States, operating under <B> the Department of Health
 Services </B>. Headquartered in Atlanta, Georgia and it provides authoritative information on various
 health-related topics.
 </li>
-<li><a href="https://www.nhs.uk/">NHS (National Health Service) </a>: The NHS is a <B> government-funded healthcare platform in the United Kingdom </B>. Established in 1948, it provides comprehensive medical services to residents, primarily financed through taxation. The NHS operates under the oversight of government health departments in England, Scotland, Wales, and Northern Ireland, offering healthcare that is largely free at the point of use.</li>
+<li><a href="https://www.nhs.uk/">NHS (National Health Service) </a>: The NHS is a <B> government-funded healthcare platform in the United Kingdom </B>. Established in 1948, it provides comprehensive medical services to residents, primarily financed through taxation and It operates under the oversight of government health departments in England, Scotland, Wales, and Northern Ireland, offering healthcare that is largely free at the point of use.</li>
 </p>
 
 This repository houses the codebase for Automatic web scraping to scrape news related to healthcare from online sources.
