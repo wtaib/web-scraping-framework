@@ -40,7 +40,7 @@ health-related topics.
 
 This repository houses the codebase for Automatic web scraping to scrape news related to healthcare from online sources.
 
-## Features:
+## Code structure:
 
 
 ```
