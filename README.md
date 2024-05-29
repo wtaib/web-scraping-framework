@@ -69,7 +69,6 @@ This section should list any major frameworks/libraries used to bootstrap your p
 
 ## Getting Started
 
-### Prerequisites
 
 
 
