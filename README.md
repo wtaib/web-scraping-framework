@@ -104,7 +104,7 @@ This section should list any major frameworks/libraries used to bootstrap your p
 
    This typically involves running a specific file by `python server.py` in the `backend` directory. The backend server will typically listen on a specific port (e.g., `http://localhost:3001`). Consult the  backend framework's documentation for details.
 
-## HeReFaNMi 🚀
+## Authors 🚀
 Autmatic web scraping framework has been developed by Walid Taib, Marouane Tliba , Mohamed Amine KERKOURI, Bruno Alessandro, Aladine Chetouani and Pierluigi Mazzeo.
 
 You can contact us by opening a new issue in the repository.
