@@ -55,7 +55,7 @@ This repository houses the codebase for Automatic web scraping to scrape news re
  ├── Frontend/ --- Holds the code for the user interface
  |    ├── App.js --- It runs the front-end server  
  ├──  components/ --- Holds the frontend components
- |         └── Main.js  --- The main component.
+ └──       └── Main.js  --- The main component.
 ```
 
 
